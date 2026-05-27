@@ -1,4 +1,4 @@
-# Introduction to Git and GitHub
+# Introduction to Git & GitHub
 
 ## Simple Interest Calculator
 
@@ -14,3 +14,4 @@ Output
 ```
 
 _© 2022 XYZ, Inc._
+
